@@ -1,0 +1,309 @@
+# Level Design Documentation
+
+## 2D Action-Platformer
+
+| Project Information | Details |
+|---|---|
+| Developer | JayyNick |
+| Project Type | Personal Portfolio Project |
+| Genre | 2D Action-Platformer |
+| Engine | Unity |
+| Programming Language | C# |
+| Framework | Unity 2D Game Kit |
+| Primary Focus | Level Design |
+| Development Status | Completed |
+
+---
+
+## 1. Project Overview
+
+This project explores the principles of 2D level design through an action-platforming environment built using Unity's 2D Game Kit.
+
+The primary focus is creating a structured gameplay experience by combining environmental design, platforming challenges, enemy encounters, interactive objects and player progression.
+
+The project investigates how environmental layout and gameplay mechanics work together to influence player behavior, decision-making and engagement.
+
+## 2. Design Objectives
+
+The primary design objectives are:
+
+- Create an intuitive and engaging gameplay environment.
+- Establish a clear player progression path.
+- Introduce gameplay mechanics through environmental interactions.
+- Maintain a balance between exploration, platforming and combat.
+- Create meaningful environmental challenges.
+- Guide players using visual and environmental cues.
+- Maintain consistency between level geometry and character movement capabilities.
+
+## 3. Core Design Pillars
+
+### Exploration
+
+Encourage players to observe their surroundings, discover interactive elements and navigate the environment.
+
+### Platforming
+
+Create movement-based challenges that require jumping, positioning, timing and spatial awareness.
+
+### Combat
+
+Integrate enemy encounters into the environment without unnecessarily interrupting player progression.
+
+### Progression
+
+Introduce challenges in a structured manner, allowing players to become familiar with mechanics before encountering more demanding situations.
+
+### Environmental Readability
+
+Ensure platforms, hazards, interactive objects and navigable areas are visually distinguishable.
+
+## 4. Core Gameplay Loop
+
+The intended gameplay loop follows this structure:
+
+**Explore → Identify Challenge → Navigate Environment → Overcome Obstacles → Progress**
+
+The player navigates the environment, encounters platforming or combat challenges, interacts with gameplay elements and progresses toward the level objective.
+
+## 5. Level Structure
+
+The level design follows a proposed progression-based structure.
+
+| Stage | Design Purpose |
+|---|---|
+| Introduction | Establish the environment and familiarize players with movement |
+| Exploration | Introduce environmental navigation |
+| Initial Challenge | Introduce basic platforming obstacles |
+| Combat Encounter | Introduce enemy interactions |
+| Environmental Challenge | Combine movement, timing and hazards |
+| Advanced Challenge | Test previously introduced mechanics |
+| Completion | Provide a clear progression objective |
+
+The actual level layout can be documented using an annotated screenshot showing the starting location, enemy positions, obstacles, checkpoints and destination.
+
+## 6. Player Progression
+
+Player progression is designed around the gradual introduction of gameplay challenges.
+
+The intended progression includes:
+
+- Familiarization with character movement.
+- Introduction of basic jumping challenges.
+- Interaction with environmental objects.
+- Introduction of enemies and hazards.
+- Combination of movement and combat mechanics.
+- Progression toward the level objective.
+
+The objective is to avoid introducing excessive complexity before the player understands the fundamental mechanics.
+
+## 7. Level Design Principles
+
+### Visual Guidance
+
+Environmental composition, platform placement and interactive objects can guide players toward intended destinations without relying entirely on explicit instructions.
+
+### Gameplay Readability
+
+Players should be able to distinguish safe areas, hazards, enemies and interactive elements.
+
+### Spatial Awareness
+
+Platform distances, elevation differences and obstacle placement should account for the character's movement capabilities.
+
+### Risk and Reward
+
+Optional challenges can encourage exploration by offering alternative routes or meaningful rewards where supported by the gameplay.
+
+### Difficulty Progression
+
+Challenges should increase gradually rather than introducing sudden and unpredictable difficulty spikes.
+
+### Gameplay Pacing
+
+Platforming, combat and exploration sections should provide variation in gameplay intensity.
+
+## 8. Environment Design
+
+The environment design focuses on combining visual presentation with functional gameplay requirements.
+
+Key considerations include:
+
+- Terrain composition.
+- Platform placement.
+- Foreground and background separation.
+- Environmental decorations.
+- Navigable pathways.
+- Collision boundaries.
+- Hazard visibility.
+- Visual consistency.
+- Interactive object placement.
+
+Unity's Tilemap system provides a modular approach to constructing and modifying 2D environments.
+
+## 9. Platforming Design
+
+Platforming challenges are designed around the movement capabilities of the player character.
+
+Important considerations include:
+
+- Jump distance.
+- Platform width.
+- Vertical elevation.
+- Landing space.
+- Obstacle placement.
+- Movement timing.
+- Visibility of upcoming challenges.
+- Recovery opportunities after failed attempts.
+
+The intended objective is to create challenging but understandable movement-based gameplay.
+
+## 10. Enemy Encounter Design
+
+Enemy placement should complement the surrounding level geometry and gameplay flow.
+
+Encounter design considerations include:
+
+- Enemy positioning.
+- Player visibility.
+- Available movement space.
+- Combat accessibility.
+- Encounter frequency.
+- Environmental hazards near combat areas.
+- Transition between combat and exploration.
+
+Enemy encounters should provide meaningful challenges rather than functioning solely as obstacles.
+
+## 11. Environmental Hazards
+
+Environmental hazards introduce additional movement and timing challenges.
+
+Hazard design considerations include:
+
+- Clear visual communication.
+- Appropriate placement.
+- Predictable interaction behavior.
+- Sufficient reaction time.
+- Consistent damage feedback.
+- Fair recovery opportunities.
+
+Hazards should challenge the player's understanding of movement mechanics while maintaining readable gameplay.
+
+## 12. Difficulty and Gameplay Pacing
+
+The intended difficulty curve progresses from basic movement challenges toward more complex gameplay interactions.
+
+| Phase | Intended Difficulty |
+|---|---|
+| Introduction | Easy |
+| Initial Platforming | Easy |
+| Enemy Introduction | Moderate |
+| Environmental Challenges | Moderate |
+| Combined Challenges | Moderate to Challenging |
+| Final Section | Challenging |
+
+Lower-intensity sections can provide recovery time between demanding encounters.
+
+## 13. Level Design Workflow
+
+The project can be documented through the following development stages:
+
+1. Level concept and objective definition.
+2. Initial layout planning.
+3. Geometry and platform construction.
+4. Tilemap-based environment development.
+5. Player pathway definition.
+6. Enemy and hazard placement.
+7. Gameplay interaction configuration.
+8. Visual environment detailing.
+9. Playtesting and debugging.
+10. Final refinement.
+
+## 14. Technical Implementation
+
+The project uses Unity's component-based development environment and existing 2D Game Kit functionality.
+
+Relevant technical systems include:
+
+| System | Purpose |
+|---|---|
+| Tilemap | Modular 2D environment construction |
+| Physics 2D | Physical interactions |
+| Colliders | Collision detection |
+| Triggers | Gameplay event activation |
+| Animator | Character and object animation |
+| Prefabs | Reusable gameplay objects |
+| C# Scripts | Gameplay behavior |
+| Scene Management | Level organization |
+| 2D Game Kit | Existing gameplay framework |
+
+## 15. Playtesting and Quality Assurance
+
+The following areas should be evaluated during playtesting:
+
+- Player movement responsiveness.
+- Jump distances and platform accessibility.
+- Collision accuracy.
+- Enemy encounter balance.
+- Environmental hazard behavior.
+- Player progression.
+- Health and damage feedback.
+- Checkpoint and respawn behavior, where implemented.
+- Animation transitions.
+- Unintended level boundaries.
+- Gameplay readability.
+
+Playtesting results should be used to identify issues and refine the level layout.
+
+## 16. Individual Contributions
+
+The project's primary contribution is the application of level design principles within an existing gameplay framework.
+
+Contribution areas to document include:
+
+- Level layout construction.
+- Environment composition.
+- Platform and obstacle placement.
+- Gameplay object configuration.
+- Enemy encounter placement.
+- Scene organization.
+- Gameplay testing and debugging.
+- Project-specific modifications.
+
+Existing Game Kit functionality is distinguished from independently designed or modified project elements.
+
+## 17. Future Improvements
+
+Potential future improvements include:
+
+- Additional levels with distinct environments.
+- More varied enemy encounters.
+- Optional exploration paths.
+- Improved environmental storytelling.
+- Additional interactive puzzles.
+- More advanced platforming challenges.
+- Improved accessibility.
+- Expanded gameplay mechanics.
+- Further difficulty balancing.
+
+## 18. Conclusion
+
+This project demonstrates the application of level design principles within a 2D action-platformer environment.
+
+Its primary focus is understanding the relationship between environmental layout, gameplay mechanics, player progression and interactive challenges.
+
+The project serves as a foundation for developing more advanced level design and gameplay programming skills.
+
+## 19. Credits and Attribution
+
+- Level Design and Project Development: JayyNick
+- Game Engine: Unity
+- Base Gameplay Framework: Unity 2D Game Kit
+- Original Game Kit assets, characters, animations and framework: Unity and their respective creators.
+
+Third-party assets remain subject to their original licensing terms.
+
+---
+
+**Developer:** JayyNick
+
+Gameplay Programming | Level Design | Game Development
